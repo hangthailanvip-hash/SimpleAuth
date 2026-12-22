@@ -1,0 +1,13 @@
+name: SimpleAuth
+version: 1.0
+main: vn.anarchy.SimpleAuth
+api-version: '1.21'
+commands:
+  register:
+    aliases: [reg]
+  login:
+    aliases: [l]
+  changepassword:
+    aliases: [changepw]
+  authreset:
+    permission: op
